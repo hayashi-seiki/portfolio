@@ -5,14 +5,14 @@
     font-style: normal;
     font-weight: 500;
     font-display: swap;
-    src: url('https://cdn.jsdelivr.net/npm/oswald-webfont@0.0.1/fonts/Oswald-Medium.woff2') format('woff2');
+    src: url('../fonts/Oswald-Medium.woff2') format('woff2');
 }
 @font-face {
     font-family: 'Oswald';
     font-style: normal;
     font-weight: 700;
     font-display: swap;
-    src: url('https://cdn.jsdelivr.net/npm/oswald-webfont@0.0.1/fonts/Oswald-Bold.woff2') format('woff2');
+    src: url('../fonts/Oswald-Bold.woff2') format('woff2');
 }
 
 :root {
@@ -973,7 +973,7 @@ footer { text-align: center; padding: 50px; background: #fff; color: #888; font-
     gap: 20px;
 }
 
-/* 問い合わせ */
+/* 問い合わせページ */
 .contact-lead {
     text-align: center;
     margin-top: -20px; /* タイトルとの距離を調整 */
@@ -1193,7 +1193,7 @@ fieldset {
     to { transform: rotate(360deg); }
 }
 
-/* Thanks Page */
+/* サンクスページ */
 .thanks-container {
     text-align: center;
     padding-top: 60px;
